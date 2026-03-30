@@ -20,9 +20,9 @@
   "dependencies": {
     "enhanced-resolve": "5.10.0",
     "escalade": "3.1.1",
-    "semver": "^7.3.8"
+    "semver": "^7.7.4"
   },
   "devDependencies": {
-    "next": "14.2.35"
+    "next": "15.5.14"
   }
 }
